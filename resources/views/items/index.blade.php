@@ -16,7 +16,7 @@
         @foreach ($items as $item)
             <tr>
                 <td>{{ $item['id'] }}</td>
-                <td>{{ $item['name'] }}</td>
+                <td><a href="/items/{{ $item['id'] }}">{{ $item['name'] }}</a></td>
                 <td>{{ $item['quantity'] }}</td>
                 <td>₱{{ number_format($item['price']) }}</td>
             </tr>
